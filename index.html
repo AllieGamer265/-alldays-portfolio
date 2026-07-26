@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllDays — Desarrolladora | Biotecnología + Tech</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">AllDays</div>
+        <div class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#timeline">Mi Historia</a>
+            <a href="#skills">Skills</a>
+            <a href="#certificados">Certificados</a>
+            <a href="#videos">Videos</a>
+            <a href="#sobremi">Yo</a>
+            <a href="#blog">Blog</a>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="avatar-frame">
+                <div class="avatar-placeholder">👩🏽‍💻</div>
+            </div>
+            <h1>AllDays</h1>
+            <p class="subtitle">Desarrolladora | 11 años | Biotecnología + Tech</p>
+            <p class="tagline">De Scratch a React. 73 proyectos. 2 años creando soluciones reales.</p>
+            <div class="stats-bar">
+                <div class="stat">
+                    <span class="stat-number">73</span>
+                    <span class="stat-label">Proyectos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Tecnologías</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Años de experiencia</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="portfolio" class="section">
+        <h2 class="section-title">Mis Proyectos</h2>
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterProjects('all', this)">Todos</button>
+            <button class="filter-btn" onclick="filterProjects('game', this)">🎮 Juegos</button>
+            <button class="filter-btn" onclick="filterProjects('web', this)">🕸️ Apps Web</button>
+            <button class="filter-btn" onclick="filterProjects('react', this)">⚛️ React/Next</button>
+            <button class="filter-btn" onclick="filterProjects('3d', this)">🧊 3D/AR</button>
+            <button class="filter-btn" onclick="filterProjects('python', this)">🐍 Python</button>
+        </div>
+        <div class="portfolio-grid" id="portfolio-grid"></div>
+    </section>
+
+    <section id="timeline" class="section timeline-section">
+        <h2 class="section-title">Mi Historia</h2>
+        <div class="timeline" id="timeline-container">
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2024 — 9 años</span>
+                    <h3>Scratch Code</h3>
+                    <p>Todo empezó con Scratch. Aprendí lógica arrastrando bloques. Hice mis primeros juegos y
+                        animaciones. Ahí descubrí que quería crear cosas con código.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2024 — Roblox Studio</span>
+                    <h3>Construyendo mundos</h3>
+                    <p>Me pasé a Roblox Studio. Aprendí a crear juegos 3D y a usar Lua para darle vida a mis mundos. Ahí
+                        hice mi primer ahorcado y una calculadora... pero se perdieron en mi vieja laptop. 💔</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2024 — Constructor 3D</span>
+                    <h3>Creando en 3D</h3>
+                    <p>Exploré Constructor 3D para hacer juegos sin tanto código. Pero me di cuenta de que quería
+                        entender qué había detrás de todo.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2024-2025 — Cambio de laptop</span>
+                    <h3>Un nuevo comienzo</h3>
+                    <p>Mi laptop vieja dejó de funcionar. Con la nueva, volví a empezar con más fuerza. Aprendí HTML,
+                        CSS y JavaScript. No me detuve.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2025 — LOVE 2D y Lua</span>
+                    <h3>De vuelta a Lua</h3>
+                    <p>Con LOVE 2D volví a Lua, pero esta vez haciendo juegos de verdad. Aprendí a programar gráficos,
+                        física y sonido. Cada juego era mejor que el anterior.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2025 — JavaScript y Python</span>
+                    <h3>El boom de los proyectos</h3>
+                    <p>Hice Tetris, Snake, Candy Crush, ajedrez, carreras... Aprendí Python, Firebase, y empecé a hacer
+                        apps web completas. Ya eran 50+ proyectos.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2025 — Demo en YouTube</span>
+                    <h3>Mi primer video</h3>
+                    <p>Grabé una demo de mi cajero con autenticación y la subí a YouTube. Fue la primera vez que
+                        mostraba mi código al mundo. Me sentí orgullosa.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2025 — React y Next.js</span>
+                    <h3>Migré al siguiente nivel</h3>
+                    <p>Migré a React y Next.js. Hice apps 3D con Three.js, realidades aumentadas, y un wiki de
+                        videojuegos con inteligencia artificial.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="year">2026 — 11 años, ahora mismo</span>
+                    <h3>Feria de ciencias y mi futuro</h3>
+                    <p>Presenté mi simulador 3D con movimientos por cámara en la Feria de ciencias Pauta. Quiero
+                        ser biotecnóloga. Ahora estoy aprendiendo frameworks y bases de datos para seguir creando cosas
+                        que importan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">Mis Skills</h2>
+        <div class="skills-container" id="skills-container"></div>
+    </section>
+
+    <section id="certificados" class="section">
+        <h2 class="section-title">Mis Certificados</h2>
+        <p class="certificates-intro">Credenciales que respaldan mi aprendizaje y dedicación.</p>
+        <div class="certificates-grid">
+            <div class="certificate-card">
+                <div class="certificate-glow"></div>
+                <div class="certificate-icon">🏅</div>
+                <h3>Certificado de Programación</h3>
+                <p class="certificate-desc">Certificado que acredita mis conocimientos y habilidades en desarrollo de
+                    software y programación.</p>
+                <div class="certificate-actions">
+                    <a href="alicecode.pdf" target="_blank" class="cert-btn cert-btn-view">
+                        <span class="cert-btn-icon">👁️</span> Ver certificado
+                    </a>
+                </div>
+            </div>
+            <div class="certificate-card">
+                <div class="certificate-glow"></div>
+                <div class="certificate-icon">🎓</div>
+                <h3>Certificado de Tecnología</h3>
+                <p class="certificate-desc">Certificado que valida mi formación y competencias en tecnología y
+                    desarrollo web.</p>
+                <div class="certificate-actions">
+                    <a href="alicecode2.pdf" target="_blank" class="cert-btn cert-btn-view">
+                        <span class="cert-btn-icon">👁️</span> Ver certificado
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section">
+        <h2 class="section-title">Mi Blog</h2>
+        <div class="blog-grid" id="blog-grid">
+            <div class="blog-card">
+                <h3>Lo que aprendí en 2 años</h3>
+                <span class="blog-date">2026</span>
+                <p>Cuando empecé a los 9 años con Scratch, todo era confuso. No entendía qué era la gravedad en un juego, no sabía qué significaban los comandos, y todo parecía imposible. Había días en que quería dejarlo. Pero seguí intentando, bloque por bloque. Después vino Roblox Studio, y ahí entendí que el código era más que arrastrar cosas. Luego Constructor 3D, LOVE 2D, y cada herramienta me enseñó algo nuevo. Hoy sé React, Next.js, Firebase, Three.js, Python... no fue fácil, pero cada error me hizo mejor. El secreto: no rendirse, aunque todo parezca imposible al principio.</p>
+            </div>
+            <div class="blog-card">
+                <h3>Mi proyecto favorito: el Cajero</h3>
+                <span class="blog-date">2026</span>
+                <p>El cajero ha sido uno de mis proyectos más complejos y favoritos. Usé HTML, CSS, JavaScript y Firebase para hacer una app con autenticación. Mi familia entera estuvo pendiente: mis tíos, primos y hasta mis abuelos lo jugaron aunque no entendían muy bien de qué se trataba. Mi papá se conecta todos los días a probarlo, aunque todavía tiene mucho por mejorar. Fue el proyecto que más orgullo me dio terminar.</p>
+            </div>
+            <div class="blog-card">
+                <h3>Consejo para otros niños</h3>
+                <span class="blog-date">2026</span>
+                <p>No necesitas ser un genio. Solo necesitas curiosidad y paciencia. Si yo pude, tú también puedes. ¡Y
+                    es súper divertido!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="cta-card">
+            <h2>¿Buscas a alguien con ganas de aprender?</h2>
+            <p>Estoy buscando oportunidades de beca, pasantía o colaboración en áreas de tecnología y biotecnología.</p>
+            <p class="cta-highlight">Disponibilidad inmediata | Horario escolar flexible</p>
+        </div>
+    </section>
+
+    <section id="videos" class="section">
+        <h2 class="section-title">Mis Videos</h2>
+        <p class="videos-intro">Mis demos y proyectos grabados. Mis propias manos, mi propio código.</p>
+        <div class="videos-grid">
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/mW6Oeq37QVk" title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Bitácora Digital</h3>
+                    <span class="video-tag">🎓 Feria de Ciencias</span>
+                    <p>Mi bitácora digital para la feria de ciencias de mi escuela. Todo lo que aprendí, documentado.
+                    </p>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/y-tgqKokPwA"
+                        title="Simulador 3D con movimiento de manos" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Simulador 3D</h3>
+                    <span class="video-tag">🖐️ Se mueve con tus manos</span>
+                    <p>Un simulador 3D que se controla con el movimiento de tus manos. Tecnología e innovación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobremi" class="section">
+        <h2 class="section-title">Sobre mí</h2>
+        <div class="about-card">
+            <div class="about-avatar">👩🏽‍💻</div>
+            <h3>AllDays</h3>
+            <p class="about-age">11 años | Desarrolladora autodidacta</p>
+            <p class="about-bio">Empecé a programar a los 9 años con Scratch y no me he detenido. Me gusta crear cosas que la gente pueda usar y disfrutar. Sueño con ser biotecnóloga y combinar tecnología con ciencia para hacer el mundo un poco mejor.</p>
+            <div class="about-links" id="about-links">
+                <a href="https://github.com/AllieGamer265" class="about-link github" target="_blank">
+                    <span class="link-icon">🐙</span>
+                    <span class="link-text">AllieGamer265</span>
+                </a>
+
+            </div>
+            <div class="about-extra">
+                <p><strong>📍 Educación:</strong> Homeschooler</p>
+                <p><strong>🎯 Enfoque:</strong> Biotecnología + Desarrollo web</p>
+                <p><strong>⏰ Cómo trabajo:</strong> Tomo clases, practico 1 hora diaria (horarios flexibles)</p>
+                <p><strong>🛠️ Herramientas:</strong> Antigravity, Visual Studio Code, Canva</p>
+                <p><strong>📦 Stack actual:</strong> HTML, CSS, JavaScript, React, Next.js, Firebase, Three.js</p>
+                <p><strong>🌱 Aprendiendo ahora:</strong> Python, frameworks y bases de datos</p>
+                <p><strong>💡 Habilidades:</strong> Diagramas de flujo, diseño web, diseño gráfico con Canva</p>
+            </div>
+            <p class="about-footer">Si buscas a alguien curiosa, creativa y con ganas de aprender... escríbeme. 💜</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>AllDays — Desarrolladora | Biotecnología + Tech</p>
+        <p class="footer-sub">11 años. 73 proyectos. Abierta a oportunidades.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
