@@ -1,150 +1,169 @@
-const projects = [
-    { name: "ajedrez", desc: "Juego de ajedrez completo en el navegador", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "Battalla", desc: "Juego de batalla por turnos", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "bob it", desc: "Juego estilo Bop It - reflejos y memoria", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "candy crush 2.0", desc: "Clon de Candy Crush", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "carrera de motos", desc: "Juego de carreras de motos con assets multimedia", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "Cells", desc: "Simulación de células biológicas", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "dino", desc: "Clon del juego del dinosaurio de Chrome", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "Ecosistema", desc: "Simulador de ecosistema natural", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "emoji chef", desc: "Juego de cocina con emojis", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "games 2", desc: "12 minijuegos: snake, tetris, pong, memory, y más", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "gato 2026", desc: "Juego del gato (tres en línea) en un solo HTML", tags: ["HTML"], category: "game", status: "🟡" },
-    { name: "gato nuevo", desc: "Otra versión del juego del gato", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "juego", desc: "Juego híbrido Python + JavaScript", tags: ["HTML", "CSS", "JS", "Python"], category: "game", status: "🟡" },
-    { name: "juego de carreras", desc: "Juego de carreras simple", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "Juego-con-mi-hermana", desc: "Proyecto colaborativo con mi hermana", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "Juego-de-mesa", desc: "Juego de mesa digital", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "javascript-tetris", desc: "Tetris clásico portado de jakesgordon.com", tags: ["HTML", "JS"], category: "game", status: "🟢" },
-    { name: "memorama", desc: "Juego de memoria con cartas", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "Pelea de robots", desc: "Juego de peleas de robots con sprites", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "sorpresa", desc: "Página sorpresa", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "tetris", desc: "Otra implementación de Tetris", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "terminal-quest", desc: "Juego para aprender comandos Linux y PowerShell - 25 niveles", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "Videojuego-dificil", desc: "Videojuego tipo space shooter con múltiples modos", tags: ["HTML", "CSS", "JS"], category: "game", status: "🟡" },
-    { name: "Amistad", desc: "App de lista de amigos", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "ayuda-escuela", desc: "Ayudante para tareas escolares", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Cajero", desc: "Cajero automático con autenticación Firebase", tags: ["HTML", "CSS", "JS", "Firebase"], category: "web", status: "🟡" },
-    { name: "Club de ciencias", desc: "Página del club de ciencias", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Gumball", desc: "Página fan de Gumball (Cartoon Network)", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "independencia de mexico", desc: "Quiz de la Independencia de México", tags: ["HTML", "CSS", "JS", "Python"], category: "web", status: "🟡" },
-    { name: "Nueva carpeta", desc: "App web simple", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Nuevo proyecto", desc: "App de mascota zen", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "nuevo proyecto dibujo", desc: "App generadora de ideas de dibujo", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Pagina web", desc: "Página web genérica", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Pinguinos", desc: "App de pingüinos con backend Firebase", tags: ["HTML", "CSS", "JS", "Firebase"], category: "web", status: "🟡" },
-    { name: "proyecto-fungis", desc: "Proyecto de hongos", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "proyecto2lego", desc: "Proyecto relacionado con LEGO", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Relax", desc: "App de relajación y bienestar", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Study-space", desc: "Espacio de estudio virtual", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Tienda", desc: "App de tienda / comercio", tags: ["HTML", "CSS", "JS"], category: "web", status: "🟡" },
-    { name: "Arti", desc: "App safe-creative con Vite", tags: ["Vite", "JS"], category: "react", status: "🟡" },
-    { name: "Hongos", desc: "App educativa sobre hongos con Next.js", tags: ["Next.js", "React"], category: "react", status: "🟢" },
-    { name: "Juego-Interesante", desc: "Hub de juegos 3D con Three.js y Framer Motion", tags: ["Next.js", "Three.js", "TypeScript"], category: "3d", status: "🟡" },
-    { name: "lego3 otra vez", desc: "App de ideas de sets LEGO con React", tags: ["React", "Vite"], category: "react", status: "🟢" },
-    { name: "paint2.0", desc: "App de dibujo con soporte multi-idioma (i18n)", tags: ["React", "i18next"], category: "react", status: "🟡" },
-    { name: "Proyecto-de-videojuego", desc: "Juego Survival Horizon con Vite", tags: ["Vite", "JS"], category: "game", status: "🟡" },
-    { name: "wikigamer", desc: "Wiki de videojuegos con IA generativa y SQLite", tags: ["Next.js", "React", "AI", "SQLite"], category: "react", status: "🟢" },
-    { name: "Applicacion-enserio-no-web", desc: "Juegos de consola retro en Python (Pacman, Tetris, Snake)", tags: ["Python"], category: "python", status: "🟡" },
-    { name: "Juego-para-moviles", desc: "Juegos Pong y Snake en Python", tags: ["Python"], category: "python", status: "🟡" },
-    { name: "mascota.py", desc: "Mascota virtual en Python con Pygame", tags: ["Python"], category: "python", status: "🟡" },
-    { name: "bio-historia-3d", desc: "App educativa 3D con simulador de célula y escenas históricas de México", tags: ["Next.js", "Three.js", "TypeScript"], category: "3d", status: "🟢" },
-    { name: "3d-hongos", desc: "Visualizador 3D de modelo PLY", tags: ["HTML", "3D"], category: "3d", status: "🟡" },
-    { name: "Hongos-Vr-1-prueba", desc: "Prueba de realidad aumentada con AR.js", tags: ["HTML", "JS", "AR.js"], category: "3d", status: "🟡" },
-    { name: "Visualizador3D", desc: "Visualizador de modelos 3D (GLB)", tags: ["HTML", "3D"], category: "3d", status: "🟡" },
-    { name: "PrinceJS", desc: "Reimplementación del Prince of Persia original con Phaser 3", tags: ["Phaser", "JS"], category: "game", status: "🟢" },
-];
+﻿(function () {
+    var nav = document.getElementById('nav');
+    var toggle = document.getElementById('nav-toggle');
+    var links = document.getElementById('nav-links');
+    var progressBar = document.getElementById('scroll-progress-bar');
+    var backTop = document.getElementById('back-top');
 
-const skills = [
-    { name: "Scratch", level: 95, emoji: "🐱", projects: "Donde todo empezó" },
-    { name: "Roblox Studio", level: 70, emoji: "🏗️", projects: "Juegos 3D" },
-    { name: "Lua / LOVE 2D", level: 65, emoji: "💜", projects: "Juegos 2D" },
-    { name: "HTML/CSS", level: 95, emoji: "🎨", projects: "40+" },
-    { name: "JavaScript", level: 90, emoji: "⚡", projects: "40+" },
-    { name: "React", level: 70, emoji: "⚛️", projects: "5+" },
-    { name: "Next.js", level: 65, emoji: "▲", projects: "4" },
-    { name: "TypeScript", level: 55, emoji: "🔷", projects: "3" },
-    { name: "Python", level: 60, emoji: "🐍", projects: "5+" },
-    { name: "Firebase", level: 55, emoji: "🔥", projects: "2" },
-    { name: "Three.js", level: 50, emoji: "🧊", projects: "3" },
-    { name: "Git", level: 60, emoji: "🔀", projects: "10+" },
-];
+    function onScroll() {
+        var y = window.scrollY || document.documentElement.scrollTop;
+        if (nav) {
+            if (y > 10) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        }
+        if (progressBar) {
+            var h = document.documentElement.scrollHeight - window.innerHeight;
+            var pct = h > 0 ? (y / h) * 100 : 0;
+            progressBar.style.width = pct + '%';
+        }
+        if (backTop) {
+            if (y > 500) backTop.classList.add('visible');
+            else backTop.classList.remove('visible');
+        }
+    }
 
-let currentFilter = 'all';
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
 
-function renderProjects(filter = 'all') {
-    const grid = document.getElementById('portfolio-grid');
-    const filtered = filter === 'all' ? projects : projects.filter(p => p.category === filter);
-    
-    grid.innerHTML = filtered.map(p => {
-        const tagClass = p.category === 'game' ? 'game' : 
-                         p.category === 'react' ? 'react' : 
-                         p.category === 'python' ? 'python' : 
-                         p.category === '3d' ? 'three-d' : '';
-        return `
-        <div class="portfolio-card">
-            <div class="card-header">
-                <h3>${p.name}</h3>
-                <span class="status">${p.status}</span>
-            </div>
-            <p>${p.desc}</p>
-            <div class="tech-tags">
-                ${p.tags.map(t => `<span class="tech-tag ${tagClass}">${t}</span>`).join('')}
-            </div>
-        </div>
-    `}).join('');
-}
-
-function filterProjects(category, btn) {
-    currentFilter = category;
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    renderProjects(category);
-}
-
-function renderSkills() {
-    const container = document.getElementById('skills-container');
-    container.innerHTML = skills.map(s => `
-        <div class="skill-card">
-            <div class="skill-card-header">
-                <h3>${s.name}</h3>
-                <span class="skill-emoji">${s.emoji}</span>
-            </div>
-            <div class="skill-bar-container">
-                <div class="skill-bar" style="width: 0%" data-level="${s.level}"></div>
-            </div>
-            <div class="skill-info">
-                <span>${s.projects} proyectos</span>
-                <span>${s.level}%</span>
-            </div>
-        </div>
-    `).join('');
-
-    setTimeout(() => {
-        document.querySelectorAll('.skill-bar').forEach(bar => {
-            bar.style.width = bar.dataset.level + '%';
+    if (toggle && links) {
+        toggle.addEventListener('click', function () {
+            var isOpen = links.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
-    }, 300);
-}
 
-function animateOnScroll() {
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
-            }
+        links.querySelectorAll('a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                links.classList.remove('open');
+                toggle.setAttribute('aria-expanded', 'false');
+            });
         });
-    }, { threshold: 0.1 });
+    }
 
-    document.querySelectorAll('.portfolio-card, .timeline-card, .skill-card, .blog-card, .certificate-card').forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(20px)';
-        el.style.transition = 'all 0.6s ease';
-        observer.observe(el);
+    if (backTop) {
+        backTop.addEventListener('click', function () {
+            var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        });
+    }
+
+    var revealTargets = document.querySelectorAll(
+        '.project-card, .timeline-item, .skill-group, .cert-card, .about-portrait, .about-body, .contact-copy, .contact-aside, .stat'
+    );
+
+    revealTargets.forEach(function (el) {
+        el.classList.add('reveal');
     });
-}
 
-renderProjects();
-renderSkills();
-setTimeout(animateOnScroll, 100);
+    if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        revealTargets.forEach(function (el) {
+            observer.observe(el);
+        });
+    } else {
+        revealTargets.forEach(function (el) {
+            el.classList.add('visible');
+        });
+    }
+
+  // i18n
+  var langBtn = document.getElementById('lang-toggle');
+  var currentLang = 'es';
+  var translations = {
+    en: {
+      "nav.projects":"Projects","nav.timeline":"Background","nav.skills":"Skills","nav.certs":"Certificates","nav.about":"About","nav.contact":"Contact",
+      "hero.eyebrow":"Software development \u00b7 Biotechnology",
+      "hero.title":"I build digital solutions with rigor and scientific curiosity.",
+      "hero.lead":"I'm AllDays, an 11-year-old self-taught developer. Over two years I have built 73 projects that integrate programming, design, and science, with the goal of creating useful, purposeful tools.",
+      "hero.cta1":"View projects","hero.cta2":"Contact",
+      "hero.stat1":"Projects","hero.stat2":"Years of practice","hero.stat3":"Technologies",
+      "projects.eyebrow":"Selected projects","projects.title":"Featured work","projects.lead":"A selection of projects that reflect my technical approach and my interest in science.",
+      "p1.type":"3D visualization \u00b7 Education",
+      "p1.desc":"An educational application that combines a 3D cell simulator with historical scenes from Mexico. The project includes camera-movement control and was presented at the Pauta Science Fair, where it advanced to the national stage.",
+      "p1.b1":"Computer-vision interaction to manipulate the scene.","p1.b2":"Real-time modeling and rendering with Three.js.","p1.b3":"Recognition: top scores and advancement to the national stage.",
+      "p2.type":"Web application \u00b7 Authentication",
+      "p2.desc":"An ATM simulator with sign-up and sign-in powered by Firebase. This project solidified my understanding of authentication flows and data persistence in web applications.",
+      "p2.b1":"Authentication and session handling with Firebase.","p2.b2":"Functional interface designed for clarity of use.","p2.b3":"My first public video demo of my work.",
+      "p3.type":"Web application \u00b7 AI",
+      "p3.desc":"A video game encyclopedia built with Next.js that integrates AI-assisted content generation and local storage with SQLite. It represents my work with more complete full-stack architectures.",
+      "p3.b1":"Generative AI integration for content creation.","p3.b2":"Data persistence with SQLite.","p3.b3":"Component-based architecture with React and Next.js.",
+      "projects.note":"Beyond these projects, I have built games, simulations, web tools, and 3D/AR experiments, totaling 73 documented projects.",
+      "timeline.eyebrow":"Background","timeline.title":"Learning and growth","timeline.lead":"A self-taught journey, built through consistent practice and progressive learning.",
+      "t1.title":"Programming fundamentals","t1.desc":"I started programming at age 9 with Scratch. I then explored Roblox Studio (Lua) and 3D Constructor, which laid the foundation for my interest in building interactive experiences.",
+      "t2.title":"Transition to web development","t2.desc":"After losing my first projects to a hardware failure, I resumed learning with HTML, CSS, and JavaScript. This stage strengthened my discipline and my ability to start over with better judgment.",
+      "t3.title":"Technical consolidation","t3.desc":"Built more than 50 projects across games and web applications. I added Python, Firebase, and LOVE 2D. I published my first video demo of an app with authentication.",
+      "t4.title":"Specialization and scientific focus","t4.desc":"Moved to React and Next.js, with projects in Three.js and augmented reality. Presented a 3D simulator at the Pauta Science Fair, advancing to the national stage. I am currently deepening my knowledge of Python, frameworks, and databases.",
+      "skills.eyebrow":"Skills","skills.title":"Technical knowledge","skills.lead":"Technologies and tools I use to build my projects.",
+      "skills.g1":"Languages & fundamentals","skills.g2":"Frameworks & libraries","skills.g3":"Tools & practice",
+      "skills.note":"Currently in continuous learning: Python, frameworks, and databases.",
+      "certs.eyebrow":"Certificates","certs.title":"Recognitions and credentials","certs.lead":"Documents that support my training and participation in academic and scientific activities.",
+      "c1.type":"Certificate","c1.title":"Programming","c1.desc":"Certifies knowledge and skills in software development and programming.","c1.link":"View document",
+      "c2.type":"Certificate","c2.title":"Technology","c2.desc":"Validates training and competencies in technology and web development.","c2.link":"View document",
+      "c3.type":"Workshop","c3.title":"Pauta Workshop","c3.desc":"Certifies completion of the Pauta workshop.","c3.link":"View document",
+      "c4.type":"Recognition","c4.title":"Top scores at the state fair","c4.desc":"Recognition for achieving one of the highest scores at the state fair.","c4.link":"View document",
+      "c5.type":"Recognition","c5.title":"Advancement to the national stage","c5.desc":"Recognition for advancing to the national stage and completing the state stage.","c5.link":"View document",
+      "c6.type":"Recognition","c6.title":"Codédex Monthly Challenge (November)","c6.desc":"Winner of the UGC Video Challenge in the Codédex community.","c6.link":"View challenge","c6.proof":"View screenshot",
+      "about.eyebrow":"About me","about.title":"AllDays",
+      "about.lead":"An 11-year-old self-taught developer with a particular interest in the intersection of technology and biotechnology.",
+      "about.p1":"I began programming at age 9 and have since maintained a consistent practice of learning and creating. My education is self-directed, complemented by structured classes and one hour of daily practice. I am interested in building solutions that are clear, functional, and useful.",
+      "about.p2":"My professional goal is to become a biotechnologist and apply software development to real scientific problems.",
+      "about.locLabel":"Location","about.locValue":"Mexico","about.eduLabel":"Education","about.eduValue":"Homeschooler, self-taught in software development","about.focusLabel":"Focus","about.focusValue":"Biotechnology and web development","about.langLabel":"Languages","about.langValue":"Spanish (native); English and Japanese (learning)",
+      "contact.eyebrow":"Contact","contact.title":"Let's connect","contact.lead":"I am open to learning opportunities, collaboration, and purpose-driven projects. If my work is of interest, I would be glad to talk.",
+      "contact.mail":"Email","contact.availLabel":"Availability","contact.availText":"Open to learning opportunities, mentorship, and collaboration on technology and science projects.",
+      "footer.copy":"\u00a9 2026 AllDays. Software development and biotechnology.",
+      "backtop":"Back to top"
+    }
+  };
+
+  // store original Spanish
+  var original = {};
+  document.querySelectorAll('[data-i18n]').forEach(function (el) {
+    original[el.getAttribute('data-i18n')] = el.innerHTML;
+  });
+
+  function setLang(lang) {
+    currentLang = lang;
+    document.documentElement.lang = lang === 'en' ? 'en' : 'es';
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      if (lang === 'en' && translations.en[key]) {
+        el.innerHTML = translations.en[key];
+      } else if (lang === 'es' && original[key]) {
+        el.innerHTML = original[key];
+      }
+    });
+    if (langBtn) {
+      langBtn.textContent = lang === 'en' ? 'ES' : 'EN';
+      langBtn.setAttribute('aria-label', lang === 'en' ? 'Cambiar a espa\u00f1ol' : 'Switch to English');
+      langBtn.title = lang === 'en' ? 'Espa\u00f1ol' : 'English';
+    }
+    if (backTop) {
+      var label = lang === 'en' ? translations.en.backtop : 'Volver al inicio';
+      backTop.setAttribute('aria-label', label);
+      backTop.setAttribute('title', label);
+    }
+    document.title = lang === 'en'
+      ? 'AllDays | Software Development & Biotechnology'
+      : 'AllDays | Desarrollo de software y biotecnolog\u00eda';
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) {
+      meta.setAttribute('content', lang === 'en'
+        ? 'Portfolio of AllDays, a software developer focused on biotechnology. Projects in web development, 3D visualization, and interactive applications.'
+        : 'Portafolio de AllDays, desarrolladora de software con enfoque en biotecnología. Proyectos en desarrollo web, visualización 3D y aplicaciones interactivas.');
+    }
+  }
+
+  if (langBtn) {
+    langBtn.addEventListener('click', function () {
+      setLang(currentLang === 'es' ? 'en' : 'es');
+    });
+  }
+
+})();
